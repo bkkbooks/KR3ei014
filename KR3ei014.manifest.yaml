@@ -1,0 +1,697 @@
+canonical_identifier: bkk:krp/KR3ei014/v1
+canonical_location: https://kanripo.org/bkk/KR3ei014/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 濟生集
+  identifiers:
+    krp: KR3ei014
+  tags:
+    kr-categories: KR3ei
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei014.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei014_000.yaml, hash: 'sha256:15ed5e369e3579fb7c06a4584e41305ba74e8eff2d028faadd0b925248d86c2d'}
+  - {seq: 1, filename: KR3ei014_001.yaml, hash: 'sha256:51aa02242d8360f2979f8ba533be666ab5685ef9c40534733cc15c3d2d7008ed'}
+  - {seq: 2, filename: KR3ei014_002.yaml, hash: 'sha256:39f4edba2e1287a6474a9ee2d9ff4061119dd4cb2ae321b5ba8d623d3df39d02'}
+  - {seq: 3, filename: KR3ei014_003.yaml, hash: 'sha256:d5820c9070ac50635e12449b7a99174647001b715d471a9b05f6f96474fc89a8'}
+  - {seq: 4, filename: KR3ei014_004.yaml, hash: 'sha256:e6c47580fb81bc7347450b7fa00358cc6be8f7cbcc31a8eb3e7af3035df2bf96'}
+  - {seq: 5, filename: KR3ei014_005.yaml, hash: 'sha256:e1be51fc4696191c546b255dec99265f364bd8108a71e4b036a3ce2e0506982e'}
+  - {seq: 6, filename: KR3ei014_006.yaml, hash: 'sha256:eba6bff9b72b924b716516b332066639f9e20f23fd90082c39e1c807a83cdf76'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei014_000.markers.yaml, hash: 'sha256:05945b33d2da17d7e0b3ee65903036888b64b49c362e7824a10c3c0c41b8e6c5'}
+  - {seq: 1, role: markers, filename: assets/KR3ei014_001.markers.yaml, hash: 'sha256:050e3a3f0f251523ea4c3a61c356137e8f9967bf4acd9cad0e53496543b72e62'}
+  - {seq: 2, role: markers, filename: assets/KR3ei014_002.markers.yaml, hash: 'sha256:16009919f6947070e57f3297edcfae5772e972843fbda4434458926535bb6612'}
+  - {seq: 3, role: markers, filename: assets/KR3ei014_003.markers.yaml, hash: 'sha256:c400f962f60d5cf1a4732ebea4b4f0f2f31fcbb757238b5e2b3a1139dbdd25f3'}
+  - {seq: 4, role: markers, filename: assets/KR3ei014_004.markers.yaml, hash: 'sha256:abd9b7c1ec2dbf792630ee96d2b6006d5a624650ed0992ce539210b7884fb362'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei014_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 632
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei014_jc_000-d3.h1s1
+    span:
+    - front
+    - 632
+    - 933
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei014_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 535
+  label: 發凡
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6201
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d2
+    span:
+    - body
+    - 2
+    - 272
+  label: 保胎論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d3
+    span:
+    - body
+    - 272
+    - 1111
+  label: 廣嗣論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d4
+    span:
+    - body
+    - 1111
+    - 1604
+  label: 男女辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d5
+    span:
+    - body
+    - 1604
+    - 2628
+  label: 隨孕隨產論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d6
+    span:
+    - body
+    - 2628
+    - 2974
+  label: 墜胎論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d7
+    span:
+    - body
+    - 2974
+    - 3427
+  label: 小產失調枉死論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d8
+    span:
+    - body
+    - 3427
+    - 4152
+  label: 胎教
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d9
+    span:
+    - body
+    - 4152
+    - 4428
+  label: 胎前飲食
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d10
+    span:
+    - body
+    - 4428
+    - 4571
+  label: 成胎造化章
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d11
+    span:
+    - body
+    - 4571
+    - 4988
+  label: 孕脈論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ei014_jc_001-d5d12
+    span:
+    - body
+    - 4988
+    - 6201
+  label: 孕後便覽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6.h1s1
+    span:
+    - body
+    - 0
+    - 5863
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d2
+    span:
+    - body
+    - 2
+    - 370
+  label: 保產輯要總論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d3
+    span:
+    - body
+    - 370
+    - 854
+  label: 難產七因
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d4
+    span:
+    - body
+    - 854
+    - 1041
+  label: 酷暑
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d5
+    span:
+    - body
+    - 1041
+    - 1235
+  label: 嚴冬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d6
+    span:
+    - body
+    - 1235
+    - 3356
+  label: 節錄臨產達生要言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d7
+    span:
+    - body
+    - 3356
+    - 3562
+  label: 臨產調護法
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d8
+    span:
+    - body
+    - 3562
+    - 3900
+  label: 產後救護法
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d9
+    span:
+    - body
+    - 3900
+    - 4582
+  label: 三字寶
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d10
+    span:
+    - body
+    - 4582
+    - 4715
+  label: 臨盆七候
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d11
+    span:
+    - body
+    - 4715
+    - 5310
+  label: 產後便覽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d12
+    span:
+    - body
+    - 5310
+    - 5425
+  label: 產後忌食諸物
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d13
+    span:
+    - body
+    - 5425
+    - 5563
+  label: 產後四大忌
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ei014_jc_002-d6d14
+    span:
+    - body
+    - 5563
+    - 5863
+  label: 產後飲食論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7.h1s1
+    span:
+    - body
+    - 0
+    - 2865
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d2
+    span:
+    - body
+    - 2
+    - 168
+  label: 婦女證總論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d3
+    span:
+    - body
+    - 168
+    - 386
+  label: 室女論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d4
+    span:
+    - body
+    - 386
+    - 447
+  label: 診看婦人先問經期妊娠
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d5
+    span:
+    - body
+    - 447
+    - 578
+  label: 論經病原
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d6
+    span:
+    - body
+    - 578
+    - 1509
+  label: 論月經諸症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d7
+    span:
+    - body
+    - 1509
+    - 1789
+  label: 論治赤白各帶症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d8
+    span:
+    - body
+    - 1789
+    - 2345
+  label: 回生歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ei014_jc_003-d7d9
+    span:
+    - body
+    - 2345
+    - 2865
+  label: 七液丹醫治各症
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8.h1s1
+    span:
+    - body
+    - 0
+    - 3230
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d2
+    span:
+    - body
+    - 2
+    - 128
+  label: 胎前諸症論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d3
+    span:
+    - body
+    - 128
+    - 214
+  label: 胎前用藥三禁
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d4
+    span:
+    - body
+    - 214
+    - 280
+  label: 安胎有二法
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d5
+    span:
+    - body
+    - 280
+    - 647
+  label: 安胎活法
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d6
+    span:
+    - body
+    - 647
+    - 1252
+  label: 論孕婦嘔吐
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8.d6d4
+    span:
+    - body
+    - 735
+    - 1252
+  label: 惡阻
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d7
+    span:
+    - body
+    - 1252
+    - 1375
+  label: 胎痛
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d8
+    span:
+    - body
+    - 1375
+    - 1513
+  label: 孩兒攻心
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d9
+    span:
+    - body
+    - 1513
+    - 1580
+  label: 胎前氣急不得臥
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d10
+    span:
+    - body
+    - 1580
+    - 1715
+  label: 子懸
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d11
+    span:
+    - body
+    - 1715
+    - 1764
+  label: 子煩
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d12
+    span:
+    - body
+    - 1764
+    - 1892
+  label: 子癇
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d13
+    span:
+    - body
+    - 1892
+    - 1925
+  label: 子鳴
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d14
+    span:
+    - body
+    - 1925
+    - 1991
+  label: 子滿
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d15
+    span:
+    - body
+    - 1991
+    - 2109
+  label: 激經胎漏尿血三症總括
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d16
+    span:
+    - body
+    - 2109
+    - 2208
+  label: 三症辨治
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d17
+    span:
+    - body
+    - 2208
+    - 2338
+  label: 胎前動紅
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d18
+    span:
+    - body
+    - 2338
+    - 2405
+  label: 胎動
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d19
+    span:
+    - body
+    - 2405
+    - 2500
+  label: 毒藥傷胎
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d20
+    span:
+    - body
+    - 2500
+    - 2676
+  label: 胎漏
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d21
+    span:
+    - body
+    - 2676
+    - 3092
+  label: 跌僕傷胎
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d22
+    span:
+    - body
+    - 3092
+    - 3133
+  label: 胎前小便不通
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d23
+    span:
+    - body
+    - 3133
+    - 3182
+  label: 胎前浮腫
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d24
+    span:
+    - body
+    - 3182
+    - 3204
+  label: 胎前陰門腫
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ei014_jc_004-d8d25
+    span:
+    - body
+    - 3204
+    - 3230
+  label: 胎前乳腫
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ei014_jc_005-d9.h1s1
+    span:
+    - body
+    - 0
+    - 3
+  label: 卷五佚
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ei014_jc_006-d10.h1s1
+    span:
+    - body
+    - 0
+    - 3
+  label: 卷六佚
+  type: section
+  level: 1
+hash: sha256:762471e6eeacc9674bb57adc6844f6dfbdde4f4e1f22bcef3c94659a4861c5df
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

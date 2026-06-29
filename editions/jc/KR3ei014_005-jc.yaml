@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3ei014/jc/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷五佚
+  hash: sha256:15178626612925797ac20391490ec4aa5929966444a4ea5c9f2f3f4fa176df50
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ei014_jc_005-d9.h1s1}
+metadata:
+  title: 濟生集
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei014.xml
+hash: sha256:e1be51fc4696191c546b255dec99265f364bd8108a71e4b036a3ce2e0506982e

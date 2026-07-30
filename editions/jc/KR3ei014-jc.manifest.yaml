@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ei014_000-jc.yaml, hash: 'sha256:8809b5ac268f354c81f3e56db98e41f8221c22f0b5d77be9d92d43ae7a983bbc'}
+  - {seq: 0, filename: KR3ei014_000-jc.yaml, hash: 'sha256:2d6af1866d601860f605bd6bd5091345194b258d039a06365d4a131096423282'}
   - {seq: 1, filename: KR3ei014_001-jc.yaml, hash: 'sha256:407743b5ce6636dd604cf58db0de2710b5d724bbf232dbe21e8a8185a5e901a1'}
   - {seq: 2, filename: KR3ei014_002-jc.yaml, hash: 'sha256:215fa26572d6651ffcfa12c2c923f6b993d6521879fcf7fe237d0f594a40d809'}
   - {seq: 3, filename: KR3ei014_003-jc.yaml, hash: 'sha256:ba058765e52ec260a66d77653731d0b2c7fd72a8a094d0022fc619103b30c1ac'}
@@ -25,7 +25,7 @@ assets:
   - {seq: 5, filename: KR3ei014_005-jc.yaml, hash: 'sha256:e1be51fc4696191c546b255dec99265f364bd8108a71e4b036a3ce2e0506982e'}
   - {seq: 6, filename: KR3ei014_006-jc.yaml, hash: 'sha256:eba6bff9b72b924b716516b332066639f9e20f23fd90082c39e1c807a83cdf76'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei014_000-jc.markers.yaml, hash: 'sha256:6ca2bc2cb2ffa5b3a3d73bb40199b7329c1e87b36f5d52b4cc0b822e3c2a52e1'}
+  - {seq: 0, role: markers, filename: assets/KR3ei014_000-jc.markers.yaml, hash: 'sha256:6736fbbc91b104342952b6ee334da47a99bc748ec4d8227cc496f78c740a5e06'}
   - {seq: 1, role: markers, filename: assets/KR3ei014_001-jc.markers.yaml, hash: 'sha256:677c30e5a809ba164fd7c1c82d40c680640160e127bdc9eeb215828e8d933099'}
   - {seq: 2, role: markers, filename: assets/KR3ei014_002-jc.markers.yaml, hash: 'sha256:81c5639b156b1b636bd8cafd72a5646c9e7a3e9cdee593278f83d9977f7c0675'}
   - {seq: 3, role: markers, filename: assets/KR3ei014_003-jc.markers.yaml, hash: 'sha256:ccfe8683911702c1945436d574fd0727aa739031b5f592374d510bb6abe0b116'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ei014_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 632
   label: 自序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ei014_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 632
     - 933
   label: 序
@@ -58,8 +58,8 @@ table_of_contents:
     marker_id: KR3ei014_jc_000-d4.h1s1
     span:
     - body
-    - 0
-    - 535
+    - 933
+    - 1468
   label: 發凡
   type: section
   level: 1
@@ -693,4 +693,4 @@ table_of_contents:
   label: 卷六佚
   type: section
   level: 1
-hash: sha256:59f6b75d1f7da109ad6cf04395019fd414223b08b3190d19c6b442d7666d3dca
+hash: sha256:7554d0ad10c69ae7cf417ba163031c56aa88bcf23367fcfe3ad6afb2b3548ef0
